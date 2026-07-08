@@ -1,0 +1,96 @@
+/*  Special Offers */
+
+.offers {
+  padding: 60px 50px;
+
+  background: linear-gradient(135deg, #ff6b00, #ff8c42);
+
+  text-align: center;
+
+  color: white;
+}
+.offers-content {
+  max-width: 700px;
+
+  margin: auto;
+}
+.offer-badge {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  background: rgba(255, 255, 255, 0.2);
+
+  padding: 10px 22px;
+
+  border-radius: 30px;
+
+  margin-bottom: 25px;
+
+  font-weight: 600;
+}
+.offers h2 {
+  font-size: 3rem;
+
+  margin-bottom: 20px;
+}
+.offers h2 span {
+  color: #ffe082;
+}
+.offers p {
+  line-height: 1.8;
+
+  font-size: 18px;
+
+  margin-bottom: 40px;
+}
+.offer-buttons {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 20px;
+}
+.offer-btn-primary {
+  background: white;
+
+  color: #ff6b00;
+
+  text-decoration: none;
+
+  padding: 15px 30px;
+
+  border-radius: 8px;
+
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+.offer-btn-primary:hover {
+  transform: translateY(-4px);
+
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+.offer-btn-secondary {
+  text-decoration: none;
+
+  color: white;
+
+  border: 2px solid white;
+
+  padding: 15px 30px;
+
+  border-radius: 8px;
+
+  transition: 0.3s;
+}
+.offer-btn-secondary:hover {
+  background: white;
+
+  color: #ff6b00;
+}
+.offer-btn-primary i {
+  margin-right: 10px;
+}
