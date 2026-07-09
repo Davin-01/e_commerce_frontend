@@ -74,21 +74,47 @@
         </div>
 
         <!-- Category Filter -->
-        <div class="filter-box">
+       <div class="filter-box">
 
-            <i class="fas fa-list"></i>
+    <i class="fas fa-list"></i>
 
-            <select id="categoryFilter">
+    <select id="categoryFilter">
 
-                <option value="all">All Categories</option>
-                <option value="electronics">Electronics</option>
-                <option value="fashion">Fashion</option>
-                <option value="home">Home & Living</option>
-                <option value="beauty">Beauty</option>
+        <option value="all">All Categories</option>
 
-            </select>
+        <option value="electronics">Electronics</option>
 
-        </div>
+        <option value="fashion">Fashion</option>
+
+        <option value="phones">Phones & Tablets</option>
+
+        <option value="computers">Computers & Accessories</option>
+
+        <option value="gaming">Gaming</option>
+
+        <option value="home">Home & Living</option>
+
+        <option value="kitchen">Kitchen & Dining</option>
+
+        <option value="beauty">Beauty & Personal Care</option>
+
+        <option value="health">Health & Wellness</option>
+
+        <option value="sports">Sports & Fitness</option>
+
+        <option value="automotive">Automotive</option>
+
+        <option value="books">Books & Stationery</option>
+
+        <option value="toys">Toys & Kids</option>
+
+        <option value="groceries">Groceries</option>
+
+        <option value="pets">Pet Supplies</option>
+
+    </select>
+
+</div>
 
         <!-- Sort -->
         <div class="filter-box">
@@ -111,7 +137,6 @@
       </section>
 
    <div class="products-content">
-
     <!-- Products Header -->
     <div class="products-header">
 
@@ -124,379 +149,156 @@
 
     <!-- Products Grid -->
     <div class="products-grid">
-
-        <!-- ================= Product Card ================= -->
-        <div class="product-card">
-
-            <!-- Badge -->
-            <span class="product-badge">-20%</span>
-
-            <!-- Product Actions -->
+        <div class="product-card" data-category="electronics">
             <div class="product-actions">
-
-                <button title="Add to Wishlist">
-                    <i class="far fa-heart"></i>
-                </button>
-
-                <button title="Quick View">
-                    <i class="fas fa-eye"></i>
-                </button>
-
-                <button title="Compare">
-                    <i class="fas fa-exchange-alt"></i>
-                </button>
-
             </div>
-
-            <!-- Product Image -->
             <div class="product-image">
-
-                <img src="images/p1.jpg" alt="Running Shoes">
-
+                <img src="images/p4.jpg" alt="Smart Watch">
                 <div class="image-overlay">
-
-                    <button class="quick-view-btn">
-                        <i class="fas fa-eye"></i>
-                        Quick View
-                    </button>
-
                 </div>
-
             </div>
-
-            <!-- Product Content -->
             <div class="product-content">
-
+                <p class="product-category">
+                    Electronics
+                </p>
+                <h3>
+                    Smart Watch
+                </h3>
+                <p class="product-description">
+                    Track your fitness, notifications and daily activities with ease.
+                </p>
+                <div class="rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                </div>
+                <div class="price">
+                    <div class="price-left">
+                        <span class="current-price">
+                            KSh 18,500
+                        </span>
+                    </div>
+                </div>
+                <button class="cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Add to Cart</span>
+                </button>
+            </div>
+        </div>
+  <div class="product-card" data-category="fashion">
+            <div class="product-actions">
+            </div>
+            <div class="product-image">
+                <img src="images/p1.jpg" alt="Design Shoes">
+                <div class="image-overlay">
+                </div>
+            </div>
+            <div class="product-content">
                 <p class="product-category">
                     Fashion
                 </p>
-
                 <h3>
-                    Running Shoes
+                    Outfit Shoes
                 </h3>
-
                 <p class="product-description">
-                    Lightweight and comfortable running shoes designed for everyday performance.
+                    Designer Shoes suitable for office occassions and professional events.
                 </p>
-
                 <div class="rating">
-
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star-half-alt"></i>
-
-                    <span>(128 Reviews)</span>
-
-                </div>
-
-                <p class="stock in-stock">
-                    <i class="fas fa-check-circle"></i>
-                    In Stock
-                </p>
-
-                <div class="price">
-
-                    <div class="price-left">
-
-                        <span class="current-price">
-                            KSh 32,000
-                        </span>
-
-                        <span class="old-price">
-                            KSh 40,000
-                        </span>
-
-                    </div>
-
-                </div>
-
-                <button class="cart-btn">
-
-                    <i class="fas fa-shopping-cart"></i>
-
-                    <span>Add to Cart</span>
-
-                </button>
-
-            </div>
-
-        </div>
-
-        <div class="product-card">
-
-            <span class="product-badge">NEW</span>
-
-            <div class="product-actions">
-
-                <button title="Add to Wishlist">
-                    <i class="far fa-heart"></i>
-                </button>
-
-                <button title="Quick View">
-                    <i class="fas fa-eye"></i>
-                </button>
-
-                <button title="Compare">
-                    <i class="fas fa-exchange-alt"></i>
-                </button>
-
-            </div>
-
-            <div class="product-image">
-
-                <img src="images/p4.jpg" alt="Smart Watch">
-
-                <div class="image-overlay">
-
-                    <button class="quick-view-btn">
-                        <i class="fas fa-eye"></i>
-                        Quick View
-                    </button>
-
-                </div>
-
-            </div>
-
-            <div class="product-content">
-
-                <p class="product-category">
-                    Electronics
-                </p>
-
-                <h3>
-                    Smart Watch
-                </h3>
-
-                <p class="product-description">
-                    Track your fitness, notifications and daily activities with ease.
-                </p>
-
-                <div class="rating">
-
                     <i class="fas fa-star"></i>
                     <i class="fas fa-star"></i>
                     <i class="fas fa-star"></i>
                     <i class="fas fa-star"></i>
                     <i class="far fa-star"></i>
-
-                    <span>(86 Reviews)</span>
-
                 </div>
-
-                <p class="stock in-stock">
-                    <i class="fas fa-check-circle"></i>
-                    In Stock
-                </p>
-
                 <div class="price">
-
                     <div class="price-left">
-
                         <span class="current-price">
-                            KSh 18,500
+                            KSh 17,500
                         </span>
-
                     </div>
-
                 </div>
-
                 <button class="cart-btn">
-
                     <i class="fas fa-shopping-cart"></i>
-
                     <span>Add to Cart</span>
-
                 </button>
-
             </div>
-
-        </div>
- <div class="product-card">
-
-            <span class="product-badge">NEW</span>
-
+        </div>  <div class="product-card" data-category="fashion">
             <div class="product-actions">
-
-                <button title="Add to Wishlist">
-                    <i class="far fa-heart"></i>
-                </button>
-
-                <button title="Quick View">
-                    <i class="fas fa-eye"></i>
-                </button>
-
-                <button title="Compare">
-                    <i class="fas fa-exchange-alt"></i>
-                </button>
-
             </div>
-
             <div class="product-image">
-
-                <img src="images/p3.jpg" alt="Headphones">
-
+                <img src="images/p2.jpg" alt="Sport Shoes">
                 <div class="image-overlay">
-
-                    <button class="quick-view-btn">
-                        <i class="fas fa-eye"></i>
-                        Quick View
-                    </button>
-
                 </div>
-
             </div>
-
             <div class="product-content">
-
                 <p class="product-category">
-                    Electronics
+                    Fashion
                 </p>
-
                 <h3>
-                    Smart Watch
+                    Sport Shoes
                 </h3>
-
                 <p class="product-description">
-                    Track your fitness, notifications and daily activities with ease.
+                    Get comfortable shoes for Gym and fitness exercises.
                 </p>
-
                 <div class="rating">
-
                     <i class="fas fa-star"></i>
                     <i class="fas fa-star"></i>
                     <i class="fas fa-star"></i>
                     <i class="fas fa-star"></i>
                     <i class="far fa-star"></i>
-
-                    <span>(86 Reviews)</span>
-
                 </div>
-
-                <p class="stock in-stock">
-                    <i class="fas fa-check-circle"></i>
-                    In Stock
-                </p>
-
                 <div class="price">
-
                     <div class="price-left">
-
                         <span class="current-price">
-                            KSh 18,500
+                            KSh 10,500
                         </span>
-
                     </div>
-
                 </div>
-
                 <button class="cart-btn">
-
                     <i class="fas fa-shopping-cart"></i>
-
                     <span>Add to Cart</span>
-
                 </button>
-
             </div>
-
-        </div>
-        <div class="product-card">
-
-            <span class="product-badge">HOT</span>
-
+        </div>  <div class="product-card" data-category="electronics">
             <div class="product-actions">
-
-                <button title="Add to Wishlist">
-                    <i class="far fa-heart"></i>
-                </button>
-
-                <button title="Quick View">
-                    <i class="fas fa-eye"></i>
-                </button>
-
-                <button title="Compare">
-                    <i class="fas fa-exchange-alt"></i>
-                </button>
-
             </div>
-
             <div class="product-image">
-
-                <img src="images/p3.jpg" alt="Wireless Headphones">
-
+                <img src="images/phone4.jpg" alt="Phones">
                 <div class="image-overlay">
-
-                    <button class="quick-view-btn">
-                        <i class="fas fa-eye"></i>
-                        Quick View
-                    </button>
-
                 </div>
-
             </div>
-
             <div class="product-content">
-
                 <p class="product-category">
-                    Electronics
+                    Phones and Tablets
                 </p>
-
                 <h3>
-                    Wireless Headphones
+                    Samsung Phones
                 </h3>
-
                 <p class="product-description">
-                    Premium wireless sound with noise cancellation and long battery life.
+                    Luxury Samsung Phones for Affrodable Prices
                 </p>
-
                 <div class="rating">
-
                     <i class="fas fa-star"></i>
                     <i class="fas fa-star"></i>
                     <i class="fas fa-star"></i>
                     <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-
-                    <span>(212 Reviews)</span>
-
+                    <i class="far fa-star"></i>
                 </div>
-
-                <p class="stock in-stock">
-                    <i class="fas fa-check-circle"></i>
-                    In Stock
-                </p>
-
                 <div class="price">
-
                     <div class="price-left">
-
                         <span class="current-price">
-                            KSh 9,999
+                            KSh 28,500
                         </span>
-
-                        <span class="old-price">
-                            KSh 12,500
-                        </span>
-
                     </div>
-
                 </div>
-
                 <button class="cart-btn">
-
                     <i class="fas fa-shopping-cart"></i>
-
                     <span>Add to Cart</span>
-
                 </button>
-
             </div>
-
         </div>
-
-    </div>
 
 </div>
       <!-- Pagination -->
@@ -536,5 +338,6 @@
         <p>&copy; 2026 TrustMall. All rights reserved.</p>
       </div>
     </footer>
+    <script src="js/product.js"></script>
   </body>
 </html>
